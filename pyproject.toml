@@ -1,0 +1,16 @@
+[project]
+name = "spotidal-sync"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.15"
+dependencies = [
+    "pyqobuz",
+    "python-dotenv>=1.2.4",
+    "rapidfuzz>=3.10,<4",
+    "spotipy>=2.26.0",
+    "tidalapi>=0.8.11",
+]
+
+[tool.uv.sources]
+pyqobuz = { git = "https://codeberg.org/mukkematti/pyqobuz.git", branch = "main" }
